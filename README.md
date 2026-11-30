@@ -25,17 +25,17 @@
 
 #### 🔭 Latest releases with my code
 
-- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.4](https://github.com/z-mio/ParseHub/releases/tag/v2.4.4), 1 week ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.5](https://github.com/z-mio/ParseHub/releases/tag/v2.4.5), today) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([2026.11.30-1024](https://github.com/Ovler-Young/360-T7/releases/tag/2026.11.30-1024), today) - 
 - [SayaGoodBye/nmbxd-EX](https://github.com/SayaGoodBye/nmbxd-EX) ([v4.5.0](https://github.com/SayaGoodBye/nmbxd-EX/releases/tag/v4.5.0), 2 weeks ago) - X岛-EX[nmbxd-EX] 网页端增强，移动端般的浏览体验
 - [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.1](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.1), 2 weeks ago) - 
 - [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.11.07-c227d35](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.11.07-c227d35), 3 weeks ago) - 冰数据“寒棠”后端，使用Java
-- [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([2026.11.02-1045](https://github.com/Ovler-Young/360-T7/releases/tag/2026.11.02-1045), 3 weeks ago) - 
 
 #### 🔨 My recent Pull Requests
 
-- [Add official Antigravity CLI Docker Mod](https://github.com/ovlerfork/paseo/pull/23) on [ovlerfork/paseo](https://github.com/ovlerfork/paseo) (today)
-- [Restore read-only Codex reviews for plugin updates](https://github.com/ovlerfork/paseo-cafe/pull/1) on [ovlerfork/paseo-cafe](https://github.com/ovlerfork/paseo-cafe) (1 day ago)
-- [Build and publish ARM64 container images](https://github.com/reonokiy/codex-api/pull/28) on [reonokiy/codex-api](https://github.com/reonokiy/codex-api) (1 day ago)
+- [Add official Antigravity CLI Docker Mod](https://github.com/ovlerfork/paseo/pull/23) on [ovlerfork/paseo](https://github.com/ovlerfork/paseo) (1 day ago)
+- [Restore read-only Codex reviews for plugin updates](https://github.com/ovlerfork/paseo-cafe/pull/1) on [ovlerfork/paseo-cafe](https://github.com/ovlerfork/paseo-cafe) (2 days ago)
+- [Build and publish ARM64 container images](https://github.com/reonokiy/codex-api/pull/28) on [reonokiy/codex-api](https://github.com/reonokiy/codex-api) (2 days ago)
 
 #### ⭐ Recent Stars
 
