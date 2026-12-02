@@ -6,8 +6,8 @@
 #### 👷 Check out what I'm currently working on in orgnizations!
 
 - [Losses/rune](https://github.com/Losses/rune) - Experience timeless melodies with a music player that blends classic design with modern technology.
-- [reonokiy/codex-api](https://github.com/reonokiy/codex-api) - Responses API and native Codex gateway using pinned Codex Rust libraries
-- [Ovler-Young/DizzySync](https://github.com/Ovler-Young/DizzySync) - 
+- [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) - 
+- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) - 
 
 #### 🌱 My latest projects (6 Forks and 3 Original)
 
@@ -25,21 +25,21 @@
 
 #### 🔭 Latest releases with my code
 
-- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.5](https://github.com/z-mio/ParseHub/releases/tag/v2.4.5), today) - 轻量、异步、开箱即用的社交媒体聚合解析库
-- [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([2026.11.30-1024](https://github.com/Ovler-Young/360-T7/releases/tag/2026.11.30-1024), today) - 
+- [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 1 day ago) - 
+- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.6](https://github.com/z-mio/ParseHub/releases/tag/v2.4.6), 1 day ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
 - [SayaGoodBye/nmbxd-EX](https://github.com/SayaGoodBye/nmbxd-EX) ([v4.5.0](https://github.com/SayaGoodBye/nmbxd-EX/releases/tag/v4.5.0), 2 weeks ago) - X岛-EX[nmbxd-EX] 网页端增强，移动端般的浏览体验
-- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.1](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.1), 2 weeks ago) - 
+- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.1](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.1), 3 weeks ago) - 
 - [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.11.07-c227d35](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.11.07-c227d35), 3 weeks ago) - 冰数据“寒棠”后端，使用Java
 
 #### 🔨 My recent Pull Requests
 
-- [Add official Antigravity CLI Docker Mod](https://github.com/ovlerfork/paseo/pull/23) on [ovlerfork/paseo](https://github.com/ovlerfork/paseo) (1 day ago)
-- [Restore read-only Codex reviews for plugin updates](https://github.com/ovlerfork/paseo-cafe/pull/1) on [ovlerfork/paseo-cafe](https://github.com/ovlerfork/paseo-cafe) (2 days ago)
-- [Build and publish ARM64 container images](https://github.com/reonokiy/codex-api/pull/28) on [reonokiy/codex-api](https://github.com/reonokiy/codex-api) (2 days ago)
+- [fix: send a timed-out message once more instead of holding it at once](https://github.com/Ovler-Young/efb-telegram-master/pull/88) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (2 days ago)
+- [Add official Antigravity CLI Docker Mod](https://github.com/ovlerfork/paseo/pull/23) on [ovlerfork/paseo](https://github.com/ovlerfork/paseo) (3 days ago)
+- [Restore read-only Codex reviews for plugin updates](https://github.com/ovlerfork/paseo-cafe/pull/1) on [ovlerfork/paseo-cafe](https://github.com/ovlerfork/paseo-cafe) (4 days ago)
 
 #### ⭐ Recent Stars
 
-- [AhaiMk01/esum](https://github.com/AhaiMk01/esum) - ESUM (Every Site, Unwrapped for Models): a CLI and skills that let coding agents read forums, deal blogs and fare sites (1 week ago)
+- [AhaiMk01/esum](https://github.com/AhaiMk01/esum) - ESUM (Every Site, Unwrapped for Models): a CLI and skills that let coding agents read forums, deal blogs and fare sites (2 weeks ago)
 - [Losses/rune](https://github.com/Losses/rune) - Experience timeless melodies with a music player that blends classic design with modern technology. (2 months ago)
 - [jayl-dev/Lumina](https://github.com/jayl-dev/Lumina) - Native macOS game streaming for Apple Silicon. Fork of Sunshine with system audio, virtual displays, gamepad support, and VideoToolbox fixes. (2 months ago)
 
