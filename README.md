@@ -5,8 +5,8 @@
 
 #### 👷 Check out what I'm currently working on in orgnizations!
 
-- [Losses/rune](https://github.com/Losses/rune) - Experience timeless melodies with a music player that blends classic design with modern technology.
-- [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) - 
+- [efbfork/efb-b23-expand-middleware](https://github.com/efbfork/efb-b23-expand-middleware) - EFB middleware that expands Bilibili b23.tv short links
+- [Ovler-Young/stt-vault](https://github.com/Ovler-Young/stt-vault) - 
 - [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) - 
 
 #### 🌱 My latest projects (6 Forks and 3 Original)
@@ -25,17 +25,17 @@
 
 #### 🔭 Latest releases with my code
 
-- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.8](https://github.com/z-mio/ParseHub/releases/tag/v2.4.8), today) - 轻量、异步、开箱即用的社交媒体聚合解析库
-- [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 3 days ago) - 
+- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), today) - 
+- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.8](https://github.com/z-mio/ParseHub/releases/tag/v2.4.8), 1 day ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 4 days ago) - 
 - [SayaGoodBye/nmbxd-EX](https://github.com/SayaGoodBye/nmbxd-EX) ([v4.5.0](https://github.com/SayaGoodBye/nmbxd-EX/releases/tag/v4.5.0), 3 weeks ago) - X岛-EX[nmbxd-EX] 网页端增强，移动端般的浏览体验
-- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.1](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.1), 3 weeks ago) - 
-- [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.11.07-c227d35](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.11.07-c227d35), 3 weeks ago) - 冰数据“寒棠”后端，使用Java
+- [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.11.07-c227d35](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.11.07-c227d35), 4 weeks ago) - 冰数据“寒棠”后端，使用Java
 
 #### 🔨 My recent Pull Requests
 
-- [fix: send a timed-out message once more instead of holding it at once](https://github.com/Ovler-Young/efb-telegram-master/pull/88) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (4 days ago)
-- [Add official Antigravity CLI Docker Mod](https://github.com/ovlerfork/paseo/pull/23) on [ovlerfork/paseo](https://github.com/ovlerfork/paseo) (5 days ago)
-- [Restore read-only Codex reviews for plugin updates](https://github.com/ovlerfork/paseo-cafe/pull/1) on [ovlerfork/paseo-cafe](https://github.com/ovlerfork/paseo-cafe) (6 days ago)
+- [fix: remember a group's photo across restarts](https://github.com/Ovler-Young/efb-telegram-master/pull/92) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (today)
+- [fix: stop extra QQ groups from piling up on repeated group listing](https://github.com/Ovler-Young/efb-qq-plugin-go-cqhttp/pull/11) on [Ovler-Young/efb-qq-plugin-go-cqhttp](https://github.com/Ovler-Young/efb-qq-plugin-go-cqhttp) (today)
+- [feat: sync linked chat titles and group photos with a daily sweep](https://github.com/Ovler-Young/efb-telegram-master/pull/91) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (today)
 
 #### ⭐ Recent Stars
 
