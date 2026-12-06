@@ -5,7 +5,7 @@
 
 #### 👷 Check out what I'm currently working on in orgnizations!
 
-- [efbfork/efb-b23-expand-middleware](https://github.com/efbfork/efb-b23-expand-middleware) - EFB middleware that expands Bilibili b23.tv short links
+- [icedata-top/biliproxy](https://github.com/icedata-top/biliproxy) - 
 - [Ovler-Young/stt-vault](https://github.com/Ovler-Young/stt-vault) - 
 - [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) - 
 
@@ -25,17 +25,17 @@
 
 #### 🔭 Latest releases with my code
 
-- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), today) - 
-- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.8](https://github.com/z-mio/ParseHub/releases/tag/v2.4.8), 1 day ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
-- [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 4 days ago) - 
+- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 1 day ago) - 
+- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.8](https://github.com/z-mio/ParseHub/releases/tag/v2.4.8), 2 days ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 5 days ago) - 
 - [SayaGoodBye/nmbxd-EX](https://github.com/SayaGoodBye/nmbxd-EX) ([v4.5.0](https://github.com/SayaGoodBye/nmbxd-EX/releases/tag/v4.5.0), 3 weeks ago) - X岛-EX[nmbxd-EX] 网页端增强，移动端般的浏览体验
 - [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.11.07-c227d35](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.11.07-c227d35), 4 weeks ago) - 冰数据“寒棠”后端，使用Java
 
 #### 🔨 My recent Pull Requests
 
-- [fix: remember a group's photo across restarts](https://github.com/Ovler-Young/efb-telegram-master/pull/92) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (today)
-- [fix: stop extra QQ groups from piling up on repeated group listing](https://github.com/Ovler-Young/efb-qq-plugin-go-cqhttp/pull/11) on [Ovler-Young/efb-qq-plugin-go-cqhttp](https://github.com/Ovler-Young/efb-qq-plugin-go-cqhttp) (today)
-- [feat: sync linked chat titles and group photos with a daily sweep](https://github.com/Ovler-Young/efb-telegram-master/pull/91) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (today)
+- [fix: give topic-linked chats their new picture as /update_info does](https://github.com/Ovler-Young/efb-telegram-master/pull/95) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (1 day ago)
+- [fix: remember each topic's name across restarts](https://github.com/Ovler-Young/efb-telegram-master/pull/94) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (1 day ago)
+- [fix: stop re-setting a group photo when its picture comes back in other bytes](https://github.com/Ovler-Young/efb-telegram-master/pull/93) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (1 day ago)
 
 #### ⭐ Recent Stars
 
