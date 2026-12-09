@@ -5,9 +5,9 @@
 
 #### 👷 Check out what I'm currently working on in orgnizations!
 
-- [Ovler-Young/stt-vault](https://github.com/Ovler-Young/stt-vault) - 
-- [icedata-top/biliproxy](https://github.com/icedata-top/biliproxy) - 
 - [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) - 
+- [Losses/rune](https://github.com/Losses/rune) - Experience timeless melodies with a music player that blends classic design with modern technology.
+- [Ovler-Young/stt-vault](https://github.com/Ovler-Young/stt-vault) - 
 
 #### 🌱 My latest projects (6 Forks and 3 Original)
 
@@ -25,17 +25,17 @@
 
 #### 🔭 Latest releases with my code
 
-- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 3 days ago) - 
-- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.8](https://github.com/z-mio/ParseHub/releases/tag/v2.4.8), 4 days ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.9](https://github.com/z-mio/ParseHub/releases/tag/v2.4.9), today) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 4 days ago) - 
 - [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 1 week ago) - 
 - [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.11.07-c227d35](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.11.07-c227d35), 1 month ago) - 冰数据“寒棠”后端，使用Java
 - [Ovler-Young/DizzySync](https://github.com/Ovler-Young/DizzySync) ([v2.0.0](https://github.com/Ovler-Young/DizzySync/releases/tag/v2.0.0), 5 months ago) - 
 
 #### 🔨 My recent Pull Requests
 
-- [Fix slide-detection keyframe probing, speaker-window bleed, and image format gaps](https://github.com/Ovler-Young/stt-vault/pull/10) on [Ovler-Young/stt-vault](https://github.com/Ovler-Young/stt-vault) (1 day ago)
-- [Tune Silero VAD defaults (0.45 threshold, 400ms min silence, 80ms pad)](https://github.com/Ovler-Young/stt-vault/pull/9) on [Ovler-Young/stt-vault](https://github.com/Ovler-Young/stt-vault) (1 day ago)
-- [Slim Docker images and place models in an immutable base layer](https://github.com/Ovler-Young/stt-vault/pull/8) on [Ovler-Young/stt-vault](https://github.com/Ovler-Young/stt-vault) (1 day ago)
+- [fix(deduplicate): compare fingerprints in memory and keep only duplicate marks](https://github.com/Losses/rune/pull/1068) on [Losses/rune](https://github.com/Losses/rune) (today)
+- [fix(l10n): complete Simplified Chinese strings and remove Simplified text from Traditional](https://github.com/Losses/rune/pull/1066) on [Losses/rune](https://github.com/Losses/rune) (today)
+- [Fix slide-detection keyframe probing, speaker-window bleed, and image format gaps](https://github.com/Ovler-Young/stt-vault/pull/10) on [Ovler-Young/stt-vault](https://github.com/Ovler-Young/stt-vault) (2 days ago)
 
 #### ⭐ Recent Stars
 
