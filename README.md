@@ -5,9 +5,9 @@
 
 #### 👷 Check out what I'm currently working on in orgnizations!
 
-- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) - 
 - [Losses/rune](https://github.com/Losses/rune) - Experience timeless melodies with a music player that blends classic design with modern technology.
-- [Ovler-Young/stt-vault](https://github.com/Ovler-Young/stt-vault) - 
+- [reonokiy/codex-api](https://github.com/reonokiy/codex-api) - Responses API and native Codex gateway using pinned Codex Rust libraries
+- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) - 
 
 #### 🌱 My latest projects (6 Forks and 3 Original)
 
@@ -25,17 +25,17 @@
 
 #### 🔭 Latest releases with my code
 
-- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.9](https://github.com/z-mio/ParseHub/releases/tag/v2.4.9), 2 days ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
-- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 6 days ago) - 
+- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.9](https://github.com/z-mio/ParseHub/releases/tag/v2.4.9), 3 days ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 1 week ago) - 
 - [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 1 week ago) - 
 - [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.11.07-c227d35](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.11.07-c227d35), 1 month ago) - 冰数据“寒棠”后端，使用Java
 - [Ovler-Young/DizzySync](https://github.com/Ovler-Young/DizzySync) ([v2.0.0](https://github.com/Ovler-Young/DizzySync/releases/tag/v2.0.0), 6 months ago) - 
 
 #### 🔨 My recent Pull Requests
 
-- [fix(deduplicate): compare fingerprints in memory and keep only duplicate marks](https://github.com/Losses/rune/pull/1068) on [Losses/rune](https://github.com/Losses/rune) (2 days ago)
-- [fix(l10n): complete Simplified Chinese strings and remove Simplified text from Traditional](https://github.com/Losses/rune/pull/1066) on [Losses/rune](https://github.com/Losses/rune) (2 days ago)
-- [Fix slide-detection keyframe probing, speaker-window bleed, and image format gaps](https://github.com/Ovler-Young/stt-vault/pull/10) on [Ovler-Young/stt-vault](https://github.com/Ovler-Young/stt-vault) (4 days ago)
+- [chore: upgrade Codex to 0.177.1](https://github.com/reonokiy/codex-api/pull/29) on [reonokiy/codex-api](https://github.com/reonokiy/codex-api) (1 day ago)
+- [feat(semantic-tone): only analyze tracks without a current Semantic Tone row](https://github.com/Losses/rune/pull/1070) on [Losses/rune](https://github.com/Losses/rune) (1 day ago)
+- [fix(deduplicate): compare fingerprints in memory and keep only duplicate marks](https://github.com/Losses/rune/pull/1068) on [Losses/rune](https://github.com/Losses/rune) (3 days ago)
 
 #### ⭐ Recent Stars
 
