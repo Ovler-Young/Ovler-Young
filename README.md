@@ -5,9 +5,9 @@
 
 #### 👷 Check out what I'm currently working on in orgnizations!
 
+- [Ovler-Young/neo-island-watcher](https://github.com/Ovler-Young/neo-island-watcher) - 
+- [Ovler-Young/DizzySync](https://github.com/Ovler-Young/DizzySync) - 
 - [reonokiy/codex-api](https://github.com/reonokiy/codex-api) - Responses API and native Codex gateway using pinned Codex Rust libraries
-- [Losses/rune](https://github.com/Losses/rune) - Experience timeless melodies with a music player that blends classic design with modern technology.
-- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) - 
 
 #### 🌱 My latest projects (6 Forks and 3 Original)
 
@@ -25,7 +25,7 @@
 
 #### 🔭 Latest releases with my code
 
-- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.10](https://github.com/z-mio/ParseHub/releases/tag/v2.4.10), today) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.11](https://github.com/z-mio/ParseHub/releases/tag/v2.4.11), today) - 轻量、异步、开箱即用的社交媒体聚合解析库
 - [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 1 week ago) - 
 - [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 1 week ago) - 
 - [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.11.07-c227d35](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.11.07-c227d35), 1 month ago) - 冰数据“寒棠”后端，使用Java
@@ -33,13 +33,13 @@
 
 #### 🔨 My recent Pull Requests
 
-- [fix: retain Telegram thread IDs in ordinary message logs](https://github.com/Ovler-Young/efb-telegram-master/pull/96) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (today)
-- [Automate Codex upgrades with Copilot Balance](https://github.com/reonokiy/codex-api/pull/32) on [reonokiy/codex-api](https://github.com/reonokiy/codex-api) (today)
-- [Upgrade upstream Codex to 0.177.3](https://github.com/reonokiy/codex-api/pull/31) on [reonokiy/codex-api](https://github.com/reonokiy/codex-api) (today)
+- [Drive visualizer scenes from measured accent groups and changing meters](https://github.com/Losses/rune/pull/1071) on [Losses/rune](https://github.com/Losses/rune) (today)
+- [fix: retain Telegram thread IDs in ordinary message logs](https://github.com/Ovler-Young/efb-telegram-master/pull/96) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (1 day ago)
+- [Automate Codex upgrades with Copilot Balance](https://github.com/reonokiy/codex-api/pull/32) on [reonokiy/codex-api](https://github.com/reonokiy/codex-api) (1 day ago)
 
 #### ⭐ Recent Stars
 
-- [oh-my-webbridge/oh-my-webbridge](https://github.com/oh-my-webbridge/oh-my-webbridge) - Lets an agent work in the Chrome or Firefox you already use, through a local daemon and a browser extension. (today)
+- [oh-my-webbridge/oh-my-webbridge](https://github.com/oh-my-webbridge/oh-my-webbridge) - Lets an agent work in the Chrome or Firefox you already use, through a local daemon and a browser extension. (1 day ago)
 - [AhaiMk01/esum](https://github.com/AhaiMk01/esum) - ESUM (Every Site, Unwrapped for Models): a CLI and skills that let coding agents read forums, deal blogs and fare sites (3 weeks ago)
 - [Losses/rune](https://github.com/Losses/rune) - Experience timeless melodies with a music player that blends classic design with modern technology. (2 months ago)
 
