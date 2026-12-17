@@ -5,18 +5,18 @@
 
 #### 👷 Check out what I'm currently working on in orgnizations!
 
+- [efbfork/efb-mcp-middleware](https://github.com/efbfork/efb-mcp-middleware) - MCP server middleware for EH Forwarder Bot: let an AI agent read bridged chats and send messages
 - [efbfork/efb-chat-digest-middleware](https://github.com/efbfork/efb-chat-digest-middleware) - EFB middleware: daily per-Topic and per-group chat summaries for Telegram
 - [Losses/rune](https://github.com/Losses/rune) - Experience timeless melodies with a music player that blends classic design with modern technology.
-- [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) - 
 
 #### 🌱 My latest projects (6 Forks and 3 Original)
 
+- [Ovler-Young/swift-telegram-client](https://github.com/Ovler-Young/swift-telegram-client) - A Swift Telegram client library.
 - [Ovler-Young/open-voice-bridge](https://github.com/Ovler-Young/open-voice-bridge) - 小米蓝牙遥控器 2 Pro / RC003 的原生 macOS 按键与 ATVV 语音桥接
 - [Ovler-Young/Yurigram](https://github.com/Ovler-Young/Yurigram) - An unofficial tdesktop client with more features
 - [Ovler-Young/telegram-search](https://github.com/Ovler-Young/telegram-search) - 🔍 导出并模糊搜索 Telegram 聊天记录 | Export and fuzzy search your Telegram chat history
 - [Ovler-Young/qwen3-asr.cpp](https://github.com/Ovler-Young/qwen3-asr.cpp) - Implementation of Qwen3-ASR-0.6B in GGML
 - [Ovler-Young/audiopipe](https://github.com/Ovler-Young/audiopipe) - Fast cross-platform speech-to-text inference on consumer device in Rust. Qwen3-ASR, Metal, Vulkan.
-- [Ovler-Young/crossword-generator](https://github.com/Ovler-Young/crossword-generator) - 🎲 A crossword-generator
 - ---
 
 - [Ovler-Young/wishmachine](https://github.com/Ovler-Young/wishmachine) - 
@@ -25,7 +25,7 @@
 
 #### 🔭 Latest releases with my code
 
-- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.11](https://github.com/z-mio/ParseHub/releases/tag/v2.4.11), 3 days ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.11](https://github.com/z-mio/ParseHub/releases/tag/v2.4.11), 4 days ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
 - [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 1 week ago) - 
 - [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 2 weeks ago) - 
 - [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.11.07-c227d35](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.11.07-c227d35), 1 month ago) - 冰数据“寒棠”后端，使用Java
@@ -33,14 +33,14 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Record the Telegram sender's name for messages sent from Telegram](https://github.com/Ovler-Young/efb-telegram-master/pull/97) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (today)
-- [fix: Sync the file-name title and folder album of untagged tracks](https://github.com/Losses/rune/pull/1081) on [Losses/rune](https://github.com/Losses/rune) (1 day ago)
-- [Stop running Build on pull requests](https://github.com/Losses/rune/pull/1080) on [Losses/rune](https://github.com/Losses/rune) (1 day ago)
+- [Let a rich button sit inside text and table cells](https://github.com/UInt8Co/swift-telegram-client/pull/3) on [UInt8Co/swift-telegram-client](https://github.com/UInt8Co/swift-telegram-client) (today)
+- [Parse Telegram message links](https://github.com/UInt8Co/swift-telegram-client/pull/2) on [UInt8Co/swift-telegram-client](https://github.com/UInt8Co/swift-telegram-client) (today)
+- [Record the Telegram sender's name for messages sent from Telegram](https://github.com/Ovler-Young/efb-telegram-master/pull/97) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (1 day ago)
 
 #### ⭐ Recent Stars
 
-- [oh-my-webbridge/oh-my-webbridge](https://github.com/oh-my-webbridge/oh-my-webbridge) - Lets an agent work in the Chrome or Firefox you already use, through a local daemon and a browser extension. (4 days ago)
-- [AhaiMk01/esum](https://github.com/AhaiMk01/esum) - ESUM (Every Site, Unwrapped for Models): a CLI and skills that let coding agents read forums, deal blogs and fare sites (4 weeks ago)
+- [oh-my-webbridge/oh-my-webbridge](https://github.com/oh-my-webbridge/oh-my-webbridge) - Lets an agent work in the Chrome or Firefox you already use, through a local daemon and a browser extension. (5 days ago)
+- [AhaiMk01/esum](https://github.com/AhaiMk01/esum) - ESUM (Every Site, Unwrapped for Models): a CLI and skills that let coding agents read forums, deal blogs and fare sites (1 month ago)
 - [Losses/rune](https://github.com/Losses/rune) - Experience timeless melodies with a music player that blends classic design with modern technology. (2 months ago)
 
 #### 👯 Check out some of my recent followers
