@@ -25,7 +25,7 @@
 
 #### 🔭 Latest releases with my code
 
-- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.11](https://github.com/z-mio/ParseHub/releases/tag/v2.4.11), 4 days ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.11](https://github.com/z-mio/ParseHub/releases/tag/v2.4.11), 5 days ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
 - [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 1 week ago) - 
 - [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 2 weeks ago) - 
 - [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.11.07-c227d35](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.11.07-c227d35), 1 month ago) - 冰数据“寒棠”后端，使用Java
@@ -33,13 +33,13 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Let a rich button sit inside text and table cells](https://github.com/UInt8Co/swift-telegram-client/pull/3) on [UInt8Co/swift-telegram-client](https://github.com/UInt8Co/swift-telegram-client) (today)
-- [Parse Telegram message links](https://github.com/UInt8Co/swift-telegram-client/pull/2) on [UInt8Co/swift-telegram-client](https://github.com/UInt8Co/swift-telegram-client) (today)
-- [Record the Telegram sender's name for messages sent from Telegram](https://github.com/Ovler-Young/efb-telegram-master/pull/97) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (1 day ago)
+- [chore: update MiraiGo to keep full group names](https://github.com/Ovler-Young/go-cqhttp/pull/1) on [Ovler-Young/go-cqhttp](https://github.com/Ovler-Young/go-cqhttp) (today)
+- [Ask QQ again for a group name that may be cut before naming or renaming its topic](https://github.com/Ovler-Young/efb-telegram-master/pull/99) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (today)
+- [fix: keep full group names instead of 30-byte cut copies](https://github.com/Ovler-Young/MiraiGo/pull/2) on [Ovler-Young/MiraiGo](https://github.com/Ovler-Young/MiraiGo) (today)
 
 #### ⭐ Recent Stars
 
-- [oh-my-webbridge/oh-my-webbridge](https://github.com/oh-my-webbridge/oh-my-webbridge) - Lets an agent work in the Chrome or Firefox you already use, through a local daemon and a browser extension. (5 days ago)
+- [oh-my-webbridge/oh-my-webbridge](https://github.com/oh-my-webbridge/oh-my-webbridge) - Lets an agent work in the Chrome or Firefox you already use, through a local daemon and a browser extension. (6 days ago)
 - [AhaiMk01/esum](https://github.com/AhaiMk01/esum) - ESUM (Every Site, Unwrapped for Models): a CLI and skills that let coding agents read forums, deal blogs and fare sites (1 month ago)
 - [Losses/rune](https://github.com/Losses/rune) - Experience timeless melodies with a music player that blends classic design with modern technology. (2 months ago)
 
