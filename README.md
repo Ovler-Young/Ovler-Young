@@ -11,12 +11,12 @@
 
 #### 🌱 My latest projects (6 Forks and 3 Original)
 
+- [Ovler-Young/oh-my-webbridge](https://github.com/Ovler-Young/oh-my-webbridge) - Lets an agent work in the Chrome or Firefox you already use, through a local daemon and a browser extension.
 - [Ovler-Young/swift-telegram-client](https://github.com/Ovler-Young/swift-telegram-client) - A Swift Telegram client library.
 - [Ovler-Young/open-voice-bridge](https://github.com/Ovler-Young/open-voice-bridge) - 小米蓝牙遥控器 2 Pro / RC003 的原生 macOS 按键与 ATVV 语音桥接
 - [Ovler-Young/Yurigram](https://github.com/Ovler-Young/Yurigram) - An unofficial tdesktop client with more features
 - [Ovler-Young/telegram-search](https://github.com/Ovler-Young/telegram-search) - 🔍 导出并模糊搜索 Telegram 聊天记录 | Export and fuzzy search your Telegram chat history
 - [Ovler-Young/qwen3-asr.cpp](https://github.com/Ovler-Young/qwen3-asr.cpp) - Implementation of Qwen3-ASR-0.6B in GGML
-- [Ovler-Young/audiopipe](https://github.com/Ovler-Young/audiopipe) - Fast cross-platform speech-to-text inference on consumer device in Rust. Qwen3-ASR, Metal, Vulkan.
 - ---
 
 - [Ovler-Young/wishmachine](https://github.com/Ovler-Young/wishmachine) - 
@@ -25,21 +25,21 @@
 
 #### 🔭 Latest releases with my code
 
-- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.11](https://github.com/z-mio/ParseHub/releases/tag/v2.4.11), 5 days ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
-- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 1 week ago) - 
+- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.11](https://github.com/z-mio/ParseHub/releases/tag/v2.4.11), 6 days ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 2 weeks ago) - 
 - [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 2 weeks ago) - 
 - [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.11.07-c227d35](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.11.07-c227d35), 1 month ago) - 冰数据“寒棠”后端，使用Java
 - [Ovler-Young/DizzySync](https://github.com/Ovler-Young/DizzySync) ([v2.0.0](https://github.com/Ovler-Young/DizzySync/releases/tag/v2.0.0), 6 months ago) - 
 
 #### 🔨 My recent Pull Requests
 
-- [chore: update MiraiGo to keep full group names](https://github.com/Ovler-Young/go-cqhttp/pull/1) on [Ovler-Young/go-cqhttp](https://github.com/Ovler-Young/go-cqhttp) (today)
-- [Ask QQ again for a group name that may be cut before naming or renaming its topic](https://github.com/Ovler-Young/efb-telegram-master/pull/99) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (today)
-- [fix: keep full group names instead of 30-byte cut copies](https://github.com/Ovler-Young/MiraiGo/pull/2) on [Ovler-Young/MiraiGo](https://github.com/Ovler-Young/MiraiGo) (today)
+- [Send an image repeated in a live run once, with a (+1) line per repeat](https://github.com/Ovler-Young/efb-telegram-master/pull/101) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (today)
+- [Drop the image URL lookup QQ refuses; keep the cached URL for quoted images](https://github.com/Ovler-Young/go-cqhttp/pull/4) on [Ovler-Young/go-cqhttp](https://github.com/Ovler-Young/go-cqhttp) (today)
+- [fix: ask QQ for a real URL for group images without one](https://github.com/Ovler-Young/go-cqhttp/pull/3) on [Ovler-Young/go-cqhttp](https://github.com/Ovler-Young/go-cqhttp) (today)
 
 #### ⭐ Recent Stars
 
-- [oh-my-webbridge/oh-my-webbridge](https://github.com/oh-my-webbridge/oh-my-webbridge) - Lets an agent work in the Chrome or Firefox you already use, through a local daemon and a browser extension. (6 days ago)
+- [oh-my-webbridge/oh-my-webbridge](https://github.com/oh-my-webbridge/oh-my-webbridge) - Lets an agent work in the Chrome or Firefox you already use, through a local daemon and a browser extension. (1 week ago)
 - [AhaiMk01/esum](https://github.com/AhaiMk01/esum) - ESUM (Every Site, Unwrapped for Models): a CLI and skills that let coding agents read forums, deal blogs and fare sites (1 month ago)
 - [Losses/rune](https://github.com/Losses/rune) - Experience timeless melodies with a music player that blends classic design with modern technology. (2 months ago)
 
