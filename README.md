@@ -5,9 +5,9 @@
 
 #### 👷 Check out what I'm currently working on in orgnizations!
 
+- [efbfork/efb_qq_image_fallback](https://github.com/efbfork/efb_qq_image_fallback) - 
 - [efbfork/efb-mcp-middleware](https://github.com/efbfork/efb-mcp-middleware) - MCP server middleware for EH Forwarder Bot: let an AI agent read bridged chats and send messages
-- [efbfork/efb-chat-digest-middleware](https://github.com/efbfork/efb-chat-digest-middleware) - EFB middleware: daily per-Topic and per-group chat summaries for Telegram
-- [Losses/rune](https://github.com/Losses/rune) - Experience timeless melodies with a music player that blends classic design with modern technology.
+- [UInt8Co/swift-telegram-client](https://github.com/UInt8Co/swift-telegram-client) - A Swift Telegram client library.
 
 #### 🌱 My latest projects (6 Forks and 3 Original)
 
@@ -25,17 +25,17 @@
 
 #### 🔭 Latest releases with my code
 
-- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.11](https://github.com/z-mio/ParseHub/releases/tag/v2.4.11), 6 days ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [UInt8Co/swift-telegram-client](https://github.com/UInt8Co/swift-telegram-client) ([236.2.0](https://github.com/UInt8Co/swift-telegram-client/releases/tag/236.2.0), today) - A Swift Telegram client library.
+- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.11](https://github.com/z-mio/ParseHub/releases/tag/v2.4.11), 1 week ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
 - [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 2 weeks ago) - 
 - [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 2 weeks ago) - 
 - [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.11.07-c227d35](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.11.07-c227d35), 1 month ago) - 冰数据“寒棠”后端，使用Java
-- [Ovler-Young/DizzySync](https://github.com/Ovler-Young/DizzySync) ([v2.0.0](https://github.com/Ovler-Young/DizzySync/releases/tag/v2.0.0), 6 months ago) - 
 
 #### 🔨 My recent Pull Requests
 
-- [Send an image repeated in a live run once, with a (+1) line per repeat](https://github.com/Ovler-Young/efb-telegram-master/pull/101) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (today)
-- [Drop the image URL lookup QQ refuses; keep the cached URL for quoted images](https://github.com/Ovler-Young/go-cqhttp/pull/4) on [Ovler-Young/go-cqhttp](https://github.com/Ovler-Young/go-cqhttp) (today)
-- [fix: ask QQ for a real URL for group images without one](https://github.com/Ovler-Young/go-cqhttp/pull/3) on [Ovler-Young/go-cqhttp](https://github.com/Ovler-Young/go-cqhttp) (today)
+- [Recover failed QQ images from a local content-MD5 cache](https://github.com/Ovler-Young/efb-qq-plugin-go-cqhttp/pull/24) on [Ovler-Young/efb-qq-plugin-go-cqhttp](https://github.com/Ovler-Young/efb-qq-plugin-go-cqhttp) (today)
+- [build: update MiraiGo to mark stickers by their text summary](https://github.com/Ovler-Young/go-cqhttp/pull/11) on [Ovler-Young/go-cqhttp](https://github.com/Ovler-Young/go-cqhttp) (today)
+- [message: mark images with the sticker summary as stickers](https://github.com/Ovler-Young/MiraiGo/pull/7) on [Ovler-Young/MiraiGo](https://github.com/Ovler-Young/MiraiGo) (today)
 
 #### ⭐ Recent Stars
 
