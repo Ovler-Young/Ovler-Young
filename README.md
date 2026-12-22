@@ -5,9 +5,9 @@
 
 #### 👷 Check out what I'm currently working on in orgnizations!
 
-- [efbfork/efb-qzone-middleware](https://github.com/efbfork/efb-qzone-middleware) - EFB middleware that mirrors the QQ Zone friend feed into a Telegram forum group, one topic per poster
-- [efbfork/efb-bark-middleware](https://github.com/efbfork/efb-bark-middleware) - 
+- [efbfork/efb-mcp-middleware](https://github.com/efbfork/efb-mcp-middleware) - MCP server middleware for EH Forwarder Bot: let an AI agent read bridged chats and send messages
 - [efbfork/efb_qq_image_fallback](https://github.com/efbfork/efb_qq_image_fallback) - 
+- [efbfork/efb-qzone-middleware](https://github.com/efbfork/efb-qzone-middleware) - EFB middleware that mirrors the QQ Zone friend feed into a Telegram forum group, one topic per poster
 
 #### 🌱 My latest projects (6 Forks and 3 Original)
 
@@ -25,17 +25,17 @@
 
 #### 🔭 Latest releases with my code
 
-- [UInt8Co/swift-telegram-client](https://github.com/UInt8Co/swift-telegram-client) ([236.3.0](https://github.com/UInt8Co/swift-telegram-client/releases/tag/236.3.0), today) - A Swift Telegram client library.
+- [UInt8Co/swift-telegram-client](https://github.com/UInt8Co/swift-telegram-client) ([236.3.0](https://github.com/UInt8Co/swift-telegram-client/releases/tag/236.3.0), 1 day ago) - A Swift Telegram client library.
 - [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.11](https://github.com/z-mio/ParseHub/releases/tag/v2.4.11), 1 week ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
 - [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 2 weeks ago) - 
-- [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 2 weeks ago) - 
+- [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 3 weeks ago) - 
 - [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.11.07-c227d35](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.11.07-c227d35), 1 month ago) - 冰数据“寒棠”后端，使用Java
 
 #### 🔨 My recent Pull Requests
 
-- [Give up saved feed pages that keep failing, and edit the first message on renames](https://github.com/efbfork/efb-qzone-middleware/pull/1) on [efbfork/efb-qzone-middleware](https://github.com/efbfork/efb-qzone-middleware) (today)
-- [feat: add get_qzone_feeds action](https://github.com/Ovler-Young/go-cqhttp/pull/13) on [Ovler-Young/go-cqhttp](https://github.com/Ovler-Young/go-cqhttp) (today)
-- [client: add GetQzoneFeeds to read the QQ Zone friend feed](https://github.com/Ovler-Young/MiraiGo/pull/9) on [Ovler-Young/MiraiGo](https://github.com/Ovler-Young/MiraiGo) (today)
+- [feat: let the send queue carry a text with several pictures in it](https://github.com/Ovler-Young/efb-telegram-master/pull/117) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (today)
+- [fix: delete cached downloads older than 3 days](https://github.com/Ovler-Young/go-cqhttp/pull/17) on [Ovler-Young/go-cqhttp](https://github.com/Ovler-Young/go-cqhttp) (today)
+- [build: update MiraiGo to fail over forwarded message downloads](https://github.com/Ovler-Young/go-cqhttp/pull/16) on [Ovler-Young/go-cqhttp](https://github.com/Ovler-Young/go-cqhttp) (today)
 
 #### ⭐ Recent Stars
 
