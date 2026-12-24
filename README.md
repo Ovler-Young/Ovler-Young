@@ -5,9 +5,9 @@
 
 #### 👷 Check out what I'm currently working on in orgnizations!
 
+- [efbfork/efb-mcp-middleware](https://github.com/efbfork/efb-mcp-middleware) - MCP server middleware for EH Forwarder Bot: let an AI agent read bridged chats and send messages
 - [efbfork/efb-qzone-middleware](https://github.com/efbfork/efb-qzone-middleware) - EFB middleware that mirrors the QQ Zone friend feed into a Telegram forum group, one topic per poster
 - [efbfork/efb_qq_image_fallback](https://github.com/efbfork/efb_qq_image_fallback) - 
-- [efbfork/efb-mcp-middleware](https://github.com/efbfork/efb-mcp-middleware) - MCP server middleware for EH Forwarder Bot: let an AI agent read bridged chats and send messages
 
 #### 🌱 My latest projects (6 Forks and 3 Original)
 
@@ -25,17 +25,17 @@
 
 #### 🔭 Latest releases with my code
 
-- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.12](https://github.com/z-mio/ParseHub/releases/tag/v2.4.12), 1 day ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
-- [UInt8Co/swift-telegram-client](https://github.com/UInt8Co/swift-telegram-client) ([236.3.0](https://github.com/UInt8Co/swift-telegram-client/releases/tag/236.3.0), 2 days ago) - A Swift Telegram client library.
+- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.12](https://github.com/z-mio/ParseHub/releases/tag/v2.4.12), 2 days ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [UInt8Co/swift-telegram-client](https://github.com/UInt8Co/swift-telegram-client) ([236.3.0](https://github.com/UInt8Co/swift-telegram-client/releases/tag/236.3.0), 3 days ago) - A Swift Telegram client library.
 - [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 2 weeks ago) - 
 - [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 3 weeks ago) - 
 - [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.11.07-c227d35](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.11.07-c227d35), 1 month ago) - 冰数据“寒棠”后端，使用Java
 
 #### 🔨 My recent Pull Requests
 
-- [Wait for a new topic that Telegram does not know yet](https://github.com/efbfork/efb-qzone-middleware/pull/11) on [efbfork/efb-qzone-middleware](https://github.com/efbfork/efb-qzone-middleware) (today)
-- [fix: send a picture over 10 MB as a file](https://github.com/Ovler-Young/efb-telegram-master/pull/125) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (today)
-- [Leave more of Telegram's GIF limit to ETM](https://github.com/efbfork/efb-qzone-middleware/pull/10) on [efbfork/efb-qzone-middleware](https://github.com/efbfork/efb-qzone-middleware) (today)
+- [Send the failure text when a WeChat sticker cannot be downloaded or read](https://github.com/Ovler-Young/efb-wechat-slave/pull/5) on [Ovler-Young/efb-wechat-slave](https://github.com/Ovler-Young/efb-wechat-slave) (today)
+- [fix: send a merged message although Telegram refuses a GIF in it](https://github.com/Ovler-Young/efb-telegram-master/pull/141) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (today)
+- [Log why a WeChat sticker failed and name those from the sticker shop](https://github.com/Ovler-Young/efb-wechat-slave/pull/4) on [Ovler-Young/efb-wechat-slave](https://github.com/Ovler-Young/efb-wechat-slave) (today)
 
 #### ⭐ Recent Stars
 
