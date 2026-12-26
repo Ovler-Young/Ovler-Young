@@ -5,9 +5,9 @@
 
 #### 👷 Check out what I'm currently working on in orgnizations!
 
-- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) - 
-- [efbfork/efb-mcp-middleware](https://github.com/efbfork/efb-mcp-middleware) - MCP server middleware for EH Forwarder Bot: let an AI agent read bridged chats and send messages
-- [efbfork/efb_qq_image_fallback](https://github.com/efbfork/efb_qq_image_fallback) - 
+- [efbfork/efb-qzone-middleware](https://github.com/efbfork/efb-qzone-middleware) - EFB middleware that mirrors the QQ Zone friend feed into a Telegram forum group, one topic per poster
+- [efbfork/efb-bark-middleware](https://github.com/efbfork/efb-bark-middleware) - 
+- [efbfork/efb-chat-digest-middleware](https://github.com/efbfork/efb-chat-digest-middleware) - EFB middleware: daily per-Topic and per-group chat summaries for Telegram
 
 #### 🌱 My latest projects (6 Forks and 3 Original)
 
@@ -25,21 +25,21 @@
 
 #### 🔭 Latest releases with my code
 
-- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.14](https://github.com/z-mio/ParseHub/releases/tag/v2.4.14), today) - 轻量、异步、开箱即用的社交媒体聚合解析库
-- [UInt8Co/swift-telegram-client](https://github.com/UInt8Co/swift-telegram-client) ([236.3.0](https://github.com/UInt8Co/swift-telegram-client/releases/tag/236.3.0), 4 days ago) - A Swift Telegram client library.
-- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 2 weeks ago) - 
+- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.15](https://github.com/z-mio/ParseHub/releases/tag/v2.4.15), 1 day ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [UInt8Co/swift-telegram-client](https://github.com/UInt8Co/swift-telegram-client) ([236.3.0](https://github.com/UInt8Co/swift-telegram-client/releases/tag/236.3.0), 5 days ago) - A Swift Telegram client library.
+- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 3 weeks ago) - 
 - [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 3 weeks ago) - 
 - [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.11.07-c227d35](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.11.07-c227d35), 1 month ago) - 冰数据“寒棠”后端，使用Java
 
 #### 🔨 My recent Pull Requests
 
-- [Leave QQ Zone posts out of searches in all chats unless asked for](https://github.com/efbfork/efb-mcp-middleware/pull/22) on [efbfork/efb-mcp-middleware](https://github.com/efbfork/efb-mcp-middleware) (today)
-- [Call a file of a QQ Zone post not saved only if its folder is there](https://github.com/efbfork/efb-mcp-middleware/pull/21) on [efbfork/efb-mcp-middleware](https://github.com/efbfork/efb-mcp-middleware) (today)
-- [Say in the tool texts how to follow chats and how words match, and correct the docs](https://github.com/efbfork/efb-mcp-middleware/pull/20) on [efbfork/efb-mcp-middleware](https://github.com/efbfork/efb-mcp-middleware) (today)
+- [Merge dev into cleanup](https://github.com/Ovler-Young/efb-telegram-master/pull/166) on [Ovler-Young/efb-telegram-master](https://github.com/Ovler-Young/efb-telegram-master) (today)
+- [Stop taking saved files from a local folder](https://github.com/efbfork/efb-qzone-middleware/pull/21) on [efbfork/efb-qzone-middleware](https://github.com/efbfork/efb-qzone-middleware) (today)
+- [Merge dev into cleanup](https://github.com/Ovler-Young/efb-qq-plugin-go-cqhttp/pull/62) on [Ovler-Young/efb-qq-plugin-go-cqhttp](https://github.com/Ovler-Young/efb-qq-plugin-go-cqhttp) (today)
 
 #### ⭐ Recent Stars
 
-- [oh-my-webbridge/oh-my-webbridge](https://github.com/oh-my-webbridge/oh-my-webbridge) - Lets an agent work in the Chrome or Firefox you already use, through a local daemon and a browser extension. (1 week ago)
+- [oh-my-webbridge/oh-my-webbridge](https://github.com/oh-my-webbridge/oh-my-webbridge) - Lets an agent work in the Chrome or Firefox you already use, through a local daemon and a browser extension. (2 weeks ago)
 - [AhaiMk01/esum](https://github.com/AhaiMk01/esum) - ESUM (Every Site, Unwrapped for Models): a CLI and skills that let coding agents read forums, deal blogs and fare sites (1 month ago)
 - [Losses/rune](https://github.com/Losses/rune) - Experience timeless melodies with a music player that blends classic design with modern technology. (3 months ago)
 
