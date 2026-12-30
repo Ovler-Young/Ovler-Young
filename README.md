@@ -25,17 +25,17 @@
 
 #### 🔭 Latest releases with my code
 
-- [UInt8Co/swift-telegram-client](https://github.com/UInt8Co/swift-telegram-client) ([238.0.0](https://github.com/UInt8Co/swift-telegram-client/releases/tag/238.0.0), today) - A Swift Telegram client library.
-- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.15](https://github.com/z-mio/ParseHub/releases/tag/v2.4.15), 4 days ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.12.30-01b5fda](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.12.30-01b5fda), today) - 冰数据“寒棠”后端，使用Java
+- [UInt8Co/swift-telegram-client](https://github.com/UInt8Co/swift-telegram-client) ([238.0.0](https://github.com/UInt8Co/swift-telegram-client/releases/tag/238.0.0), 1 day ago) - A Swift Telegram client library.
+- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.15](https://github.com/z-mio/ParseHub/releases/tag/v2.4.15), 5 days ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
 - [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 3 weeks ago) - 
 - [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 4 weeks ago) - 
-- [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.11.07-c227d35](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.11.07-c227d35), 1 month ago) - 冰数据“寒棠”后端，使用Java
 
 #### 🔨 My recent Pull Requests
 
-- [Keep styled spans and line breaks within their paragraph](https://github.com/efbfork/efb-mp-instantview-middleware/pull/6) on [efbfork/efb-mp-instantview-middleware](https://github.com/efbfork/efb-mp-instantview-middleware) (today)
-- [Put the whole article into each item](https://github.com/efbfork/efb-wechat-mprss/pull/3) on [efbfork/efb-wechat-mprss](https://github.com/efbfork/efb-wechat-mprss) (today)
-- [Show the links of an official account's text post as text, not as HTML](https://github.com/Ovler-Young/efb-wechat-slave/pull/17) on [Ovler-Young/efb-wechat-slave](https://github.com/Ovler-Young/efb-wechat-slave) (today)
+- [chore: require Python 3.12](https://github.com/Ovler-Young/efb-patch-middleware/pull/2) on [Ovler-Young/efb-patch-middleware](https://github.com/Ovler-Young/efb-patch-middleware) (today)
+- [chore: require Python 3.12](https://github.com/Ovler-Young/efb-link_preview-middleware/pull/3) on [Ovler-Young/efb-link_preview-middleware](https://github.com/Ovler-Young/efb-link_preview-middleware) (today)
+- [fix: ask for the address of a group picture that came without one](https://github.com/Ovler-Young/go-cqhttp/pull/36) on [Ovler-Young/go-cqhttp](https://github.com/Ovler-Young/go-cqhttp) (today)
 
 #### ⭐ Recent Stars
 
