@@ -5,9 +5,9 @@
 
 #### 👷 Check out what I'm currently working on in orgnizations!
 
-- [efbfork/efb-bark-middleware](https://github.com/efbfork/efb-bark-middleware) - 
+- [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) - 
 - [efbfork/efb-parsehub-middleware](https://github.com/efbfork/efb-parsehub-middleware) - EFB middleware: the post behind a shared link, as a Telegram rich message
-- [Ovler-Young/efb-at-block-middleware](https://github.com/Ovler-Young/efb-at-block-middleware) - 
+- [efbfork/efb-chat-digest-middleware](https://github.com/efbfork/efb-chat-digest-middleware) - EFB middleware: daily per-Topic and per-group chat summaries for Telegram
 
 #### 🌱 My latest projects (6 Forks and 3 Original)
 
@@ -25,17 +25,17 @@
 
 #### 🔭 Latest releases with my code
 
-- [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.12.30-01b5fda](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.12.30-01b5fda), today) - 冰数据“寒棠”后端，使用Java
-- [UInt8Co/swift-telegram-client](https://github.com/UInt8Co/swift-telegram-client) ([238.0.0](https://github.com/UInt8Co/swift-telegram-client/releases/tag/238.0.0), 1 day ago) - A Swift Telegram client library.
-- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.15](https://github.com/z-mio/ParseHub/releases/tag/v2.4.15), 5 days ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [icedata-top/hantang-web-backend](https://github.com/icedata-top/hantang-web-backend) ([v2026.12.30-01b5fda](https://github.com/icedata-top/hantang-web-backend/releases/tag/v2026.12.30-01b5fda), 1 day ago) - 冰数据“寒棠”后端，使用Java
+- [UInt8Co/swift-telegram-client](https://github.com/UInt8Co/swift-telegram-client) ([238.0.0](https://github.com/UInt8Co/swift-telegram-client/releases/tag/238.0.0), 2 days ago) - A Swift Telegram client library.
+- [z-mio/ParseHub](https://github.com/z-mio/ParseHub) ([v2.4.15](https://github.com/z-mio/ParseHub/releases/tag/v2.4.15), 6 days ago) - 轻量、异步、开箱即用的社交媒体聚合解析库
+- [oh-my-webbridge/oh-my-webbridge](https://github.com/oh-my-webbridge/oh-my-webbridge) ([v0.7.0](https://github.com/oh-my-webbridge/oh-my-webbridge/releases/tag/v0.7.0), 1 week ago) - Lets an agent work in the Chrome or Firefox you already use, through a local daemon and a browser extension.
 - [icedata-top/hantang-dynamic](https://github.com/icedata-top/hantang-dynamic) ([v5.10.3](https://github.com/icedata-top/hantang-dynamic/releases/tag/v5.10.3), 3 weeks ago) - 
-- [Ovler-Young/360-T7](https://github.com/Ovler-Young/360-T7) ([25.12-2026.12.01-2](https://github.com/Ovler-Young/360-T7/releases/tag/25.12-2026.12.01-2), 4 weeks ago) - 
 
 #### 🔨 My recent Pull Requests
 
-- [chore: require Python 3.12](https://github.com/Ovler-Young/efb-patch-middleware/pull/2) on [Ovler-Young/efb-patch-middleware](https://github.com/Ovler-Young/efb-patch-middleware) (today)
-- [chore: require Python 3.12](https://github.com/Ovler-Young/efb-link_preview-middleware/pull/3) on [Ovler-Young/efb-link_preview-middleware](https://github.com/Ovler-Young/efb-link_preview-middleware) (today)
-- [fix: ask for the address of a group picture that came without one](https://github.com/Ovler-Young/go-cqhttp/pull/36) on [Ovler-Young/go-cqhttp](https://github.com/Ovler-Young/go-cqhttp) (today)
+- [Show Bilibili posts as telegram-bili-feed-helper does](https://github.com/efbfork/efb-parsehub-middleware/pull/3) on [efbfork/efb-parsehub-middleware](https://github.com/efbfork/efb-parsehub-middleware) (today)
+- [fix: answer a temporary chat only through its own group](https://github.com/Ovler-Young/go-cqhttp/pull/38) on [Ovler-Young/go-cqhttp](https://github.com/Ovler-Young/go-cqhttp) (today)
+- [fix: send and receive temporary session messages reliably](https://github.com/Ovler-Young/go-cqhttp/pull/37) on [Ovler-Young/go-cqhttp](https://github.com/Ovler-Young/go-cqhttp) (today)
 
 #### ⭐ Recent Stars
 
